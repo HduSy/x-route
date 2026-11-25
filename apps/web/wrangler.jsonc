@@ -17,9 +17,9 @@
     },
     "vars": {
         // Geo routing: CN visitors → x-route.cn, everyone else → x-route.app.
-        // KILLED 2026-10: .cn domain no longer usable (Aliyun side); flip back
-        // to "true" only after .cn is restored.
-        "ENABLE_CN_REDIRECT": "false",
+        // 2026-10-20: re-enabled — both domains confirmed serving, Aliyun
+        // scare was a false alarm. Flip to "false" as the kill switch.
+        "ENABLE_CN_REDIRECT": "true",
         "CN_TARGET_DOMAIN": "x-route.cn"
     },
     "kv_namespaces": [
